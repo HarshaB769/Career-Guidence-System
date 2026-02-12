@@ -1,0 +1,580 @@
+[
+  {
+    "career": "Security Engineer",
+    "description": "Designs and implements security controls across apps, infra, and networks. Monitors threats, fixes vulnerabilities, and automates detection/response.",
+    "keywords": ["security", "siem", "ids/ips", "vulnerability", "incident response", "threat modeling", "linux", "cloud", "scripting"],
+    "courses": [
+      { "name": "Coursera: Google Cybersecurity Professional Certificate", "url": "https://www.coursera.org/professional-certificates/google-cybersecurity" },
+      { "name": "Udemy: The Complete Cyber Security Course (Vol 1)", "url": "https://www.udemy.com/topic/information-security/?deal_code=UDEAFNULP0324&utm_term=Homepage&utm_content=Textlink&utm_campaign=NewUserLP0324&utm_source=aff-campaign&utm_medium=udemyads&LSNPUBID=znpz0s2okgU&ranMID=47901&ranEAID=znpz0s2okgU&ranSiteID=znpz0s2okgU-P38Eeg0U9lt5BqdxGA.Lqw&gad_source=1" },
+      { "name": "YouTube: freeCodeCamp – Cyber Security Full Course", "url": "https://www.youtube.com/watch?v=WO7wP3QaJ_g" }
+    ]
+  },
+  {
+    "career": "Application Security Engineer",
+    "description": "Secures the software development lifecycle: code reviews, threat modeling, SAST/DAST, dependency scanning, and developer enablement using security standards.",
+    "keywords": ["appsec", "owasp", "sast", "dast", "threat modeling", "secure coding", "ci/cd", "devsecops"],
+    "courses": [
+      { "name": "Coursera: Software Security (University of Maryland)", "url": "https://www.coursera.org/learn/software-security" },
+      { "name": "OWASP: Web Security Testing Guide", "url": "https://owasp.org/www-project-web-security-testing-guide/" },
+      { "name": "YouTube: OWASP Top 10 Explained (freeCodeCamp)", "url": "https://www.youtube.com/watch?v=2-Bc4G7Zb8I" }
+    ]
+  },
+  {
+    "career": "Cybersecurity Analyst",
+    "description": "Monitors systems, triages alerts, investigates incidents, documents findings, and helps harden defenses using SIEM and endpoint tools.",
+    "keywords": ["soc", "siem", "splunk", "elastic", "logging", "threat intel", "mitre att&ck", "incident response"],
+    "courses": [
+      { "name": "Coursera: IBM Cybersecurity Analyst Professional Certificate", "url": "https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst" },
+      { "name": "TryHackMe: Security Operations Path", "url": "https://tryhackme.com/path/outline/soclevel1" },
+      { "name": "YouTube: SOC Analyst Training (John Hammond playlist)", "url": "https://www.youtube.com/playlist?list=PL1H1sBF1VAKWqzQ2v7o6Z8Vt2Hc4IHzXw" }
+    ]
+  },
+  {
+    "career": "Penetration Tester / Ethical Hacker",
+    "description": "Simulates attacks to find exploitable weaknesses. Plans scopes, performs recon/exploitation, writes reports with remediation guidance.",
+    "keywords": ["pentest", "osint", "exploitation", "post-exploitation", "web", "ad", "wireless", "reporting"],
+    "courses": [
+      { "name": "Hack The Box Academy: Penetration Testing Path", "url": "https://academy.hackthebox.com/path/preview/pentest" },
+      { "name": "Udemy: Practical Ethical Hacking (HECTIC/Heath Adams)", "url": "https://www.udemy.com/course/practical-ethical-hacking/" },
+      { "name": "YouTube: Ethical Hacking Full Course (freeCodeCamp)", "url": "https://www.youtube.com/watch?v=3Kq1MIfTWCE" }
+    ]
+  },
+  {
+    "career": "Security Operations Center (SOC) Analyst",
+    "description": "Operates in Tier 1/2 SOC, analyzes alerts, hunts threats, escalates incidents, creates detections and dashboards.",
+    "keywords": ["siem", "edr", "detections", "kql", "splunk", "use cases", "alert triage", "playbooks"],
+    "courses": [
+      { "name": "Microsoft: SC-200 Security Operations Analyst", "url": "https://learn.microsoft.com/training/paths/sc-200-microsoft-security-operations-analyst/" },
+      { "name": "Coursera: IBM Cybersecurity Analyst", "url": "https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst" },
+      { "name": "YouTube: SOC Analyst Crash Course (Day in the Life + Labs)", "url": "https://www.youtube.com/watch?v=G3e-cpL7ofc" }
+    ]
+  },
+  {
+    "career": "Cryptography Engineer",
+    "description": "Designs and integrates cryptographic protocols: key management, encryption, signatures, secure channels, and performance-safe implementations.",
+    "keywords": ["crypto", "pkc", "tls", "kdf", "key management", "protocols", "secure implementation"],
+    "courses": [
+      { "name": "Coursera: Cryptography I (Stanford – Dan Boneh)", "url": "https://www.coursera.org/learn/crypto" },
+      { "name": "Coursera: Applied Cryptography (University of Colorado)", "url": "https://www.coursera.org/specializations/applied-cryptography" },
+      { "name": "YouTube: Applied Cryptography Crash Course", "url": "https://www.youtube.com/watch?v=jhXCTbFnK8o" }
+    ]
+  },
+  {
+    "career": "Cloud Security Engineer",
+    "description": "Builds and audits secure architectures in AWS/Azure/GCP: IAM, network segmentation, workload protection, and compliance automation.",
+    "keywords": ["cloud", "iam", "kms", "security groups", "cspm", "cwpp", "terraform", "devsecops"],
+    "courses": [
+      { "name": "Coursera: AWS Cloud Security Specialization", "url": "https://www.coursera.org/specializations/aws-cloud-security" },
+      { "name": "Udemy: AZ-500 Microsoft Azure Security Engineer", "url": "https://www.udemy.com/course/az-500-azure-security-technologies/" },
+      { "name": "YouTube: GCP Security Essentials (Google Cloud Tech)", "url": "https://www.youtube.com/watch?v=3tXCrQ1TQe4" }
+    ]
+  },
+  {
+    "career": "Security Architect",
+    "description": "Creates organization-wide security architecture: standards, reference designs, risk assessments, and alignment with business and compliance.",
+    "keywords": ["architecture", "risk", "governance", "zero trust", "compliance", "threat modeling", "standards"],
+    "courses": [
+      { "name": "Coursera: Cybersecurity for Business (Colorado)", "url": "https://www.coursera.org/specializations/cybersecurity-business" },
+      { "name": "SANS: Enterprise Cloud Security Architecture", "url": "https://www.sans.org/cyber-security-courses/enterprise-cloud-security-architecture/" },
+      { "name": "YouTube: Zero Trust Architecture Deep Dive", "url": "https://www.youtube.com/watch?v=8K7qJvSxVdI" }
+    ]
+  },
+
+  {
+    "career": "Manual Tester",
+    "description": "Performs exploratory and scripted testing without automation. Designs test cases, executes test plans, and logs defects.",
+    "keywords": ["test cases", "test plans", "bug reporting", "jira", "exploratory", "regression"],
+    "courses": [
+      { "name": "Coursera: Software Testing Foundations (Minnesota)", "url": "https://www.coursera.org/learn/introduction-software-testing" },
+      { "name": "Udemy: Software Testing Masterclass (2024/2025)", "url": "https://www.udemy.com/course/software-testing-masterclass/" },
+      { "name": "YouTube: Manual Testing Full Course", "url": "https://www.youtube.com/watch?v=6i-8Xw8Jk14" }
+    ]
+  },
+  {
+    "career": "Automation Test Engineer",
+    "description": "Builds automated tests for UI, API, and services using frameworks (Selenium, Cypress, Playwright) and integrates with CI/CD.",
+    "keywords": ["selenium", "cypress", "playwright", "pytest", "jest", "ci/cd", "bdd", "api testing"],
+    "courses": [
+      { "name": "Udemy: Selenium WebDriver with Java – Basics to Advanced", "url": "https://www.udemy.com/course/selenium-real-time-examplesinterview-questions/" },
+      { "name": "Udemy: Cypress Modern Automation Testing", "url": "https://www.udemy.com/course/cypress-tutorial/" },
+      { "name": "YouTube: Playwright Testing Full Course (freeCodeCamp)", "url": "https://www.youtube.com/watch?v=ScW6hZk9s2I" }
+    ]
+  },
+  {
+    "career": "Quality Assurance (QA) Engineer",
+    "description": "Ensures product quality via strategy, planning, process improvement, metrics, and coordination across teams.",
+    "keywords": ["qa strategy", "metrics", "risk-based testing", "traceability", "process", "quality gates"],
+    "courses": [
+      { "name": "Coursera: Software Testing and Automation Specialization", "url": "https://www.coursera.org/specializations/software-testing-automation" },
+      { "name": "Udemy: QA Masterclass – Best Practices", "url": "https://www.udemy.com/course/qa-software-testing/" },
+      { "name": "YouTube: Test Planning & Strategy Crash Course", "url": "https://www.youtube.com/watch?v=2i6H9CuS3Wk" }
+    ]
+  },
+  {
+    "career": "Performance/Load Test Engineer",
+    "description": "Tests system performance and scalability using tools like JMeter, k6, and Gatling. Analyzes bottlenecks and recommends tuning.",
+    "keywords": ["performance", "load", "stress", "jmeter", "k6", "gatling", "apm", "profiling"],
+    "courses": [
+      { "name": "Udemy: Learn Apache JMeter from Scratch", "url": "https://www.udemy.com/course/learn-apache-jmeter-from-scratch/" },
+      { "name": "Grafana k6: Performance Testing Fundamentals", "url": "https://k6.io/learn/" },
+      { "name": "YouTube: JMeter Full Course", "url": "https://www.youtube.com/watch?v=ZRm2Z3H8c2I" }
+    ]
+  },
+  {
+    "career": "Security Tester",
+    "description": "Performs security-focused testing on apps/APIs: fuzzing, SAST/DAST validation, misconfig checks, and secure design reviews.",
+    "keywords": ["appsec", "owasp", "dast", "sast", "fuzzing", "api security", "burp suite"],
+    "courses": [
+      { "name": "PortSwigger: Web Security Academy (Free Labs)", "url": "https://portswigger.net/web-security" },
+      { "name": "Coursera: API Security by Google Apigee", "url": "https://www.coursera.org/learn/api-security" },
+      { "name": "YouTube: Burp Suite Crash Course", "url": "https://www.youtube.com/watch?v=1aXk2RViq4s" }
+    ]
+  },
+  {
+    "career": "Test Architect",
+    "description": "Defines test architecture, tooling, and strategy at scale. Establishes quality gates, pipelines, and test data management.",
+    "keywords": ["architecture", "ci/cd", "quality gates", "scalability", "tooling", "observability"],
+    "courses": [
+      { "name": "Coursera: Continuous Delivery & DevOps", "url": "https://www.coursera.org/specializations/devops" },
+      { "name": "Udemy: Test Automation Architecture", "url": "https://www.udemy.com/course/test-automation-architecture/" },
+      { "name": "YouTube: Testing Pyramid & Strategy Deep Dive", "url": "https://www.youtube.com/watch?v=9H0ZorX4Z1Y" }
+    ]
+  },
+
+  {
+    "career": "Database Administrator (DBA)",
+    "description": "Installs, configures, secures, backs up, and tunes databases (Oracle, PostgreSQL, MySQL, SQL Server).",
+    "keywords": ["dba", "backup", "recovery", "tuning", "high availability", "replication", "security"],
+    "courses": [
+      { "name": "Coursera: Database Management Essentials", "url": "https://www.coursera.org/learn/database-management" },
+      { "name": "Oracle University: Oracle DBA Learning", "url": "https://education.oracle.com/oracle-database" },
+      { "name": "YouTube: PostgreSQL DBA Basics", "url": "https://www.youtube.com/watch?v=SpfIwlAYaKk" }
+    ]
+  },
+  {
+    "career": "Database Developer",
+    "description": "Designs schemas, writes stored procedures, optimizes queries, and builds data access layers.",
+    "keywords": ["sql", "pl/sql", "t-sql", "indexes", "query optimization", "etl"],
+    "courses": [
+      { "name": "Coursera: SQL for Data Science", "url": "https://www.coursera.org/learn/sql-for-data-science" },
+      { "name": "Udemy: SQL & PostgreSQL for Beginners", "url": "https://www.udemy.com/course/sql-and-postgresql-for-beginners/" },
+      { "name": "YouTube: SQL Full Course (freeCodeCamp)", "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY" }
+    ]
+  },
+  {
+    "career": "Data Architect",
+    "description": "Designs enterprise data models, governs data quality, and defines data platform/warehouse architecture.",
+    "keywords": ["data modeling", "mdm", "governance", "data warehouse", "lakehouse", "etl/elt"],
+    "courses": [
+      { "name": "Coursera: Data Warehousing for Business Intelligence", "url": "https://www.coursera.org/specializations/data-warehousing" },
+      { "name": "Databricks Academy: Lakehouse Fundamentals", "url": "https://www.databricks.com/learn/training" },
+      { "name": "YouTube: Data Architecture Overview", "url": "https://www.youtube.com/watch?v=Gz1sZTF2n4s" }
+    ]
+  },
+  {
+    "career": "ETL Developer",
+    "description": "Builds pipelines to extract, transform, and load data reliably and efficiently; handles orchestration and data quality.",
+    "keywords": ["etl", "airflow", "dbt", "spark", "kafka", "sql", "orchestration"],
+    "courses": [
+      { "name": "Coursera: ETL and Data Pipelines with Shell, Airflow and Kafka", "url": "https://www.coursera.org/learn/etl-and-data-pipelines" },
+      { "name": "Udemy: Apache Airflow – Complete Hands-On", "url": "https://www.udemy.com/course/the-ultimate-hands-on-apache-airflow/" },
+      { "name": "YouTube: dbt Crash Course", "url": "https://www.youtube.com/watch?v=1Ee4bfu_t3c" }
+    ]
+  },
+  {
+    "career": "Database Security Engineer",
+    "description": "Implements database encryption, auditing, access controls, and monitors anomalies to protect data at rest/in transit.",
+    "keywords": ["tde", "rbac", "auditing", "masking", "dlp", "tls", "siem"],
+    "courses": [
+      { "name": "Coursera: Database Security (University of Colorado)", "url": "https://www.coursera.org/learn/database-security" },
+      { "name": "Udemy: SQL Server Security Basics", "url": "https://www.udemy.com/course/sql-server-security-basics/" },
+      { "name": "YouTube: Database Security Fundamentals", "url": "https://www.youtube.com/watch?v=3b3vEwY2c2Q" }
+    ]
+  },
+
+  {
+    "career": "Web Developer (Frontend/Backend/Full Stack)",
+    "description": "Builds web apps end-to-end: UI, APIs, databases, authentication, deployments, and performance.",
+    "keywords": ["html", "css", "javascript", "react", "node", "api", "sql", "auth", "deploy"],
+    "courses": [
+      { "name": "freeCodeCamp: Responsive Web Design", "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/" },
+      { "name": "Coursera: IBM Full Stack Software Developer", "url": "https://www.coursera.org/professional-certificates/ibm-full-stack-software-developer" },
+      { "name": "YouTube: Full Stack MERN Course (freeCodeCamp)", "url": "https://www.youtube.com/watch?v=7CqJlxBYj-M" }
+    ]
+  },
+  {
+    "career": "UI/UX Developer",
+    "description": "Bridges design and front-end engineering: prototypes, accessibility, design systems, and pixel-perfect implementation.",
+    "keywords": ["ui", "ux", "figma", "accessibility", "design systems", "css", "react"],
+    "courses": [
+      { "name": "Coursera: Google UX Design Professional Certificate", "url": "https://www.coursera.org/professional-certificates/google-ux-design" },
+      { "name": "Udemy: Advanced CSS and Sass", "url": "https://www.udemy.com/course/advanced-css-and-sass/" },
+      { "name": "YouTube: Figma to Code (React) Tutorial", "url": "https://www.youtube.com/watch?v=TKj2G9Y9B3g" }
+    ]
+  },
+  {
+    "career": "Web Designer",
+    "description": "Creates visual designs for websites: layout, typography, color, and assets; collaborates with developers.",
+    "keywords": ["design", "figma", "typography", "color", "wireframes", "prototypes"],
+    "courses": [
+      { "name": "Coursera: Web Design for Everybody", "url": "https://www.coursera.org/specializations/web-design" },
+      { "name": "Udemy: Web Design for Beginners", "url": "https://www.udemy.com/course/web-design-secrets/" },
+      { "name": "YouTube: Web Design Crash Course", "url": "https://www.youtube.com/watch?v=_xkSvufmjEs" }
+    ]
+  },
+  {
+    "career": "Web Accessibility Specialist",
+    "description": "Implements WCAG/ARIA to make sites accessible; audits and fixes keyboard, contrast, and screen reader issues.",
+    "keywords": ["a11y", "wcag", "aria", "screen readers", "semantic html", "audits"],
+    "courses": [
+      { "name": "edX: W3C Web Accessibility (Intro)", "url": "https://www.edx.org/learn/web-accessibility/w3c-introduction-to-web-accessibility" },
+      { "name": "Deque University: Web Accessibility Curriculum", "url": "https://dequeuniversity.com/curriculum" },
+      { "name": "YouTube: Web Accessibility Crash Course", "url": "https://www.youtube.com/watch?v=HtTyRajRuyY" }
+    ]
+  },
+
+  {
+    "career": "Systems Engineer",
+    "description": "Designs and maintains servers, virtualization, backups, monitoring, and automation across on-prem and cloud.",
+    "keywords": ["linux", "windows", "virtualization", "automation", "ansible", "monitoring"],
+    "courses": [
+      { "name": "Coursera: System Administration and IT Infrastructure Services (Google)", "url": "https://www.coursera.org/learn/system-administration-it-infrastructure-services" },
+      { "name": "Udemy: Linux Administration Bootcamp", "url": "https://www.udemy.com/course/linux-admin-bootcamp/" },
+      { "name": "YouTube: Ansible for Beginners", "url": "https://www.youtube.com/watch?v=5hycyr-8EKs" }
+    ]
+  },
+  {
+    "career": "Network Engineer",
+    "description": "Designs and manages network infrastructure: routing, switching, firewalls, VPNs, and troubleshooting.",
+    "keywords": ["ccna", "routing", "switching", "firewalls", "bgp", "ospf", "vpn"],
+    "courses": [
+      { "name": "Cisco: CCNA Training Plan", "url": "https://learningnetwork.cisco.com/s/ccna" },
+      { "name": "Udemy: CCNA 200-301 Complete Course", "url": "https://www.udemy.com/course/ccna-complete/" },
+      { "name": "YouTube: CCNA Full Course (Jeremy’s IT Lab)", "url": "https://www.youtube.com/watch?v=al8wG6q4NFs" }
+    ]
+  },
+  {
+    "career": "Systems Administrator",
+    "description": "Maintains OS, users, policies, patching, backup/restore, and operational reliability.",
+    "keywords": ["active directory", "group policy", "patching", "backup", "scripting"],
+    "courses": [
+      { "name": "Coursera: Windows Server Management and Security", "url": "https://www.coursera.org/learn/windows-server" },
+      { "name": "Udemy: Windows Server Administration for Beginners", "url": "https://www.udemy.com/course/windows-server-2019-administration/" },
+      { "name": "YouTube: Linux Sysadmin Crash Course", "url": "https://www.youtube.com/watch?v=wBp0Rb-ZJak" }
+    ]
+  },
+  {
+    "career": "Cloud Systems Administrator",
+    "description": "Runs cloud infra ops: IAM, VMs/containers, backups, monitoring, cost control, and automation.",
+    "keywords": ["aws", "azure", "gcp", "iam", "terraform", "monitoring", "cost"],
+    "courses": [
+      { "name": "Coursera: AWS Cloud Technical Essentials", "url": "https://www.coursera.org/learn/aws-cloud-technical-essentials" },
+      { "name": "Udemy: Azure Administrator (AZ-104)", "url": "https://www.udemy.com/course/70533-azure/" },
+      { "name": "YouTube: GCP Associate Cloud Engineer Prep", "url": "https://www.youtube.com/watch?v=jpno8FSqpc8" }
+    ]
+  },
+
+  {
+    "career": "Blockchain Developer",
+    "description": "Builds smart contracts, dApps, and blockchain integrations focusing on security and gas efficiency.",
+    "keywords": ["solidity", "ethereum", "smart contracts", "web3", "hardhat", "security"],
+    "courses": [
+      { "name": "Coursera: Blockchain Specialization (Buffalo)", "url": "https://www.coursera.org/specializations/blockchain" },
+      { "name": "Udemy: Ethereum and Solidity – The Complete Guide", "url": "https://www.udemy.com/course/ethereum-and-solidity-the-complete-developers-guide/" },
+      { "name": "YouTube: Solidity Full Course (freeCodeCamp)", "url": "https://www.youtube.com/watch?v=ipwxYa-F1uY" }
+    ]
+  },
+  {
+    "career": "AR/VR Developer",
+    "description": "Creates augmented and virtual reality experiences using Unity/Unreal, optimizing for performance and interaction.",
+    "keywords": ["unity", "unreal", "xr", "ar", "vr", "oculus", "arcore", "arkit"],
+    "courses": [
+      { "name": "Coursera: Unity XR: AR/VR Development", "url": "https://www.coursera.org/specializations/unity-xr" },
+      { "name": "Udemy: Complete VR Development with Unity", "url": "https://www.udemy.com/course/complete-vr-development/" },
+      { "name": "YouTube: AR/VR with Unity Crash Course", "url": "https://www.youtube.com/watch?v=2o6C7FhKQiw" }
+    ]
+  },
+  {
+    "career": "IoT Engineer",
+    "description": "Builds connected devices and edge/cloud integrations; handles firmware, protocols, and telemetry pipelines.",
+    "keywords": ["iot", "mqtt", "coap", "firmware", "embedded", "azure iot", "aws iot"],
+    "courses": [
+      { "name": "Coursera: IoT Specialization (UCI)", "url": "https://www.coursera.org/specializations/iot" },
+      { "name": "Udemy: Internet of Things (IoT) – Complete Course", "url": "https://www.udemy.com/course/iot-internet-of-things-2021-complete-course/" },
+      { "name": "YouTube: IoT Crash Course (freeCodeCamp)", "url": "https://www.youtube.com/watch?v=RFcE6Z0dQeM" }
+    ]
+  },
+  {
+    "career": "Robotics Engineer",
+    "description": "Designs robotic systems: kinematics, control, perception, and path planning with ROS and simulation.",
+    "keywords": ["ros", "control", "slam", "opencv", "kinematics", "path planning"],
+    "courses": [
+      { "name": "Coursera: Modern Robotics (Northwestern)", "url": "https://www.coursera.org/specializations/modernrobotics" },
+      { "name": "edX: Robotics MicroMasters (PennX)", "url": "https://www.edx.org/micromasters/pennx-robotics" },
+      { "name": "YouTube: ROS for Beginners", "url": "https://www.youtube.com/watch?v=LmEcyQnfpDA" }
+    ]
+  },
+  {
+    "career": "Quantum Computing Researcher",
+    "description": "Explores quantum algorithms, error correction, and hardware/software stacks (Qiskit/Cirq).",
+    "keywords": ["qiskit", "cirq", "quantum algorithms", "qaoa", "vqe", "error correction"],
+    "courses": [
+      { "name": "edX: Quantum Computing Fundamentals (MITx)", "url": "https://www.edx.org/learn/quantum-computing/mitx-quantum-information-science-i" },
+      { "name": "Qiskit: Learn Quantum Computation", "url": "https://qiskit.org/learn" },
+      { "name": "YouTube: Quantum Computing for Beginners (Qiskit)", "url": "https://www.youtube.com/watch?v=JhHMJCUmq28" }
+    ]
+  },
+  {
+    "career": "Edge Computing Engineer",
+    "description": "Builds low-latency edge apps: model optimization, device orchestration, and secure data processing close to users.",
+    "keywords": ["edge", "latency", "onnx", "tflite", "k8s", "wasm", "iot"],
+    "courses": [
+      { "name": "Coursera: Edge AI", "url": "https://www.coursera.org/learn/edge-ai" },
+      { "name": "Udemy: Edge Computing Fundamentals", "url": "https://www.udemy.com/course/edge-computing-fundamentals/" },
+      { "name": "YouTube: Edge Computing Explained", "url": "https://www.youtube.com/watch?v=bK1Wb-9WQeQ" }
+    ]
+  },
+
+  {
+    "career": "Technical Project Manager",
+    "description": "Plans and delivers technical projects: scope, schedules, risks, and stakeholder communication.",
+    "keywords": ["project management", "agile", "risk", "gantt", "jira", "communication"],
+    "courses": [
+      { "name": "Coursera: Google Project Management Certificate", "url": "https://www.coursera.org/professional-certificates/google-project-management" },
+      { "name": "Udemy: Technical Project Management", "url": "https://www.udemy.com/course/technical-project-management/" },
+      { "name": "YouTube: Project Management in 1 Hour", "url": "https://www.youtube.com/watch?v=7k3ZR8Y7e-k" }
+    ]
+  },
+  {
+    "career": "Scrum Master",
+    "description": "Facilitates Scrum ceremonies, removes impediments, and drives continuous improvement.",
+    "keywords": ["scrum", "agile", "ceremonies", "velocity", "coaching"],
+    "courses": [
+      { "name": "Coursera: Agile with Atlassian Jira", "url": "https://www.coursera.org/learn/agile-atlassian-jira" },
+      { "name": "Scrum.org: PSM Learning Path", "url": "https://www.scrum.org/pathway/professional-scrum-master" },
+      { "name": "YouTube: Scrum Master Crash Course", "url": "https://www.youtube.com/watch?v=2Vt7Ik8Ublw" }
+    ]
+  },
+  {
+    "career": "Agile Coach",
+    "description": "Guides teams and orgs in agile/lean adoption, scaling frameworks, and cultural change.",
+    "keywords": ["agile", "lean", "kanban", "scrum", "saFe", "coaching"],
+    "courses": [
+      { "name": "Coursera: Leading Agile Teams", "url": "https://www.coursera.org/learn/leading-agile-teams" },
+      { "name": "Udemy: Agile Coach Masterclass", "url": "https://www.udemy.com/course/agile-coach-masterclass/" },
+      { "name": "YouTube: Agile at Scale Overview", "url": "https://www.youtube.com/watch?v=vuPYk8DK8gQ" }
+    ]
+  },
+  {
+    "career": "Product Manager",
+    "description": "Owns product vision, roadmap, and outcomes; collaborates with design/engineering and validates with data/user research.",
+    "keywords": ["roadmap", "ux", "analytics", "prioritization", "mvp", "experimentation"],
+    "courses": [
+      { "name": "Coursera: Digital Product Management (UVA)", "url": "https://www.coursera.org/specializations/uva-darden-digital-product-management" },
+      { "name": "Udemy: Become a Product Manager (Cole Mercer)", "url": "https://www.udemy.com/course/become-a-product-manager-learn-the-skills-get-a-job/" },
+      { "name": "YouTube: Product Management in 2 Hours", "url": "https://www.youtube.com/watch?v=Iz6rJ4b5THE" }
+    ]
+  },
+  {
+    "career": "Program Manager",
+    "description": "Coordinates multiple projects to achieve strategic outcomes; manages dependencies and stakeholders.",
+    "keywords": ["program", "portfolio", "dependencies", "governance", "metrics"],
+    "courses": [
+      { "name": "Coursera: Project Portfolio Management", "url": "https://www.coursera.org/learn/project-portfolio-management" },
+      { "name": "Udemy: Program Management for Professionals", "url": "https://www.udemy.com/course/program-management-for-professionals/" },
+      { "name": "YouTube: Program Manager vs Project Manager", "url": "https://www.youtube.com/watch?v=Jw9H6r5lE1k" }
+    ]
+  },
+  {
+    "career": "Engineering Manager",
+    "description": "Leads engineering teams: hiring, mentoring, delivery cadence, architecture decisions, and technical strategy.",
+    "keywords": ["leadership", "people management", "delivery", "architecture", "strategy"],
+    "courses": [
+      { "name": "Coursera: Leadership for Engineers", "url": "https://www.coursera.org/specializations/engineering-leadership" },
+      { "name": "Udemy: Engineering Management 101", "url": "https://www.udemy.com/course/engineering-management-101/" },
+      { "name": "YouTube: How to Be an Effective EM", "url": "https://www.youtube.com/watch?v=j4w4Q4sC3Lw" }
+    ]
+  },
+  {
+    "career": "CTO (Chief Technology Officer)",
+    "description": "Defines technology vision, platform strategy, governance, and org design to scale product and engineering.",
+    "keywords": ["strategy", "architecture", "platform", "governance", "scaling", "budgeting"],
+    "courses": [
+      { "name": "Coursera: Leading Technology Strategy", "url": "https://www.coursera.org/specializations/leading-technology-strategy" },
+      { "name": "Udemy: CTO Masterclass", "url": "https://www.udemy.com/course/cto-masterclass/" },
+      { "name": "YouTube: CTO AMA / Playbooks", "url": "https://www.youtube.com/watch?v=hFhu0oYQm1I" }
+    ]
+  },
+
+  {
+    "career": "API Integration Engineer",
+    "description": "Builds and maintains integrations with external/internal APIs, handles auth, rate limits, retries, and observability.",
+    "keywords": ["api", "rest", "graphql", "oauth", "webhooks", "retry", "circuit breaker"],
+    "courses": [
+      { "name": "Coursera: API Design and Fundamentals by Google Apigee", "url": "https://www.coursera.org/learn/api-design" },
+      { "name": "Udemy: REST API Design, Development & Management", "url": "https://www.udemy.com/course/rest-api-design-the-complete-guide/" },
+      { "name": "YouTube: REST APIs Crash Course", "url": "https://www.youtube.com/watch?v=Q-BpqyOT3a8" }
+    ]
+  },
+  {
+    "career": "Middleware Engineer",
+    "description": "Works with integration/messaging platforms (Kafka, MQ, ESB), ensures reliable, secure, scalable data movement.",
+    "keywords": ["kafka", "rabbitmq", "ibm mq", "esb", "integration", "observability", "reliability"],
+    "courses": [
+      { "name": "Udemy: Apache Kafka Series – Beginners to Advanced", "url": "https://www.udemy.com/course/apache-kafka/" },
+      { "name": "Coursera: Enterprise Systems (ESB & Integration)", "url": "https://www.coursera.org/specializations/enterprise-systems" },
+      { "name": "YouTube: Kafka Crash Course", "url": "https://www.youtube.com/watch?v=HXR1m5xBXKk" }
+    ]
+  },
+  {
+    "career": "Firmware Engineer",
+    "description": "Develops low-level code for microcontrollers/SoCs; manages peripherals, bootloaders, power, and reliability.",
+    "keywords": ["c", "c++", "rtos", "drivers", "bootloader", "debugging", "jtag"],
+    "courses": [
+      { "name": "Udemy: Mastering Microcontroller & Embedded Driver Development", "url": "https://www.udemy.com/course/mastering-microcontroller-with-peripheral-driver-development/" },
+      { "name": "Coursera: Embedded Systems (UTAustinX)", "url": "https://www.coursera.org/learn/embedded-systems" },
+      { "name": "YouTube: Bare-Metal Embedded C", "url": "https://www.youtube.com/watch?v=_M9S3s1O3vQ" }
+    ]
+  },
+  {
+    "career": "Build Engineer",
+    "description": "Owns build pipelines, artifacts, caching, and reproducibility across platforms; optimizes CI to be fast and reliable.",
+    "keywords": ["ci/cd", "jenkins", "github actions", "bazel", "gradle", "caching", "containers"],
+    "courses": [
+      { "name": "Coursera: Continuous Integration and Deployment", "url": "https://www.coursera.org/learn/continuous-integration" },
+      { "name": "Udemy: Jenkins, From Zero To Hero", "url": "https://www.udemy.com/course/jenkins-from-zero-to-hero/" },
+      { "name": "YouTube: GitHub Actions Crash Course", "url": "https://www.youtube.com/watch?v=QyFcl_FBAzA" }
+    ]
+  },
+  {
+    "career": "Release Manager",
+    "description": "Plans and coordinates releases across teams; manages change control, risk, and rollbacks with strong comms.",
+    "keywords": ["release", "change management", "risk", "rollback", "communication", "scheduling"],
+    "courses": [
+      { "name": "Coursera: Software Processes and Agile Practices", "url": "https://www.coursera.org/learn/software-processes-and-agile-practices" },
+      { "name": "Udemy: DevOps Release Management", "url": "https://www.udemy.com/course/devops-release-management/" },
+      { "name": "YouTube: Release Management Explained", "url": "https://www.youtube.com/watch?v=3o0k8O2x0zU" }
+    ]
+  },
+  {
+    "career": "ERP Developer (SAP, Oracle, etc.)",
+    "description": "Customizes and extends ERP modules; builds integrations and reports; ensures data/process integrity.",
+    "keywords": ["sap", "abap", "oracle ebs", "erp", "integration", "workflows"],
+    "courses": [
+      { "name": "openSAP: ABAP Programming for SAP HANA", "url": "https://open.sap.com/courses" },
+      { "name": "Oracle University: Oracle E-Business Suite", "url": "https://education.oracle.com/oracle-e-business-suite" },
+      { "name": "YouTube: SAP ABAP for Beginners", "url": "https://www.youtube.com/watch?v=G1mJx0fV3K8" }
+    ]
+  },
+  {
+    "career": "CRM Developer (Salesforce, Dynamics, etc.)",
+    "description": "Implements and extends CRM platforms; builds custom objects, flows, integrations, and Lightning/Web APIs.",
+    "keywords": ["salesforce", "apex", "lwc", "flows", "dynamics", "power platform", "integration"],
+    "courses": [
+      { "name": "Salesforce Trailhead: Developer Beginner", "url": "https://trailhead.salesforce.com/users/strailhead/trailmixes/prepare-for-your-salesforce-platform-developer-i-credential" },
+      { "name": "Microsoft Learn: Dynamics 365 Developer", "url": "https://learn.microsoft.com/training/dynamics365/developer/" },
+      { "name": "YouTube: Salesforce Development Crash Course", "url": "https://www.youtube.com/watch?v=8nVD0xKXn9o" }
+    ]
+  },
+  {
+    "career": "Low-Code/No-Code Developer",
+    "description": "Builds apps and workflows with platforms like Power Apps, AppSheet, or Bubble; integrates data sources quickly.",
+    "keywords": ["low-code", "no-code", "power apps", "power automate", "bubble", "appsheet", "zapier"],
+    "courses": [
+      { "name": "Microsoft Learn: Power Apps Developer", "url": "https://learn.microsoft.com/training/powerplatform/power-apps/" },
+      { "name": "Coursera: No-Code Development with Google AppSheet", "url": "https://www.coursera.org/learn/appsheet-no-code" },
+      { "name": "YouTube: Bubble.io Full Course", "url": "https://www.youtube.com/watch?v=5m0tL6XkF2c" }
+    ]
+  },
+  {
+    "career": "Software Engineer / Developer",
+    "description": "Software engineers design, develop, test, and maintain software applications across various platforms. They solve complex problems and build scalable software systems.",
+    "keywords": ["coding", "algorithms", "data structures", "debugging", "software design", "problem solving", "oop", "version control"],
+    "courses": [
+      { "name": "Coursera: Software Engineering Essentials", "url": "https://www.coursera.org/learn/software-engineering" },
+      { "name": "Udemy: Software Engineering Fundamentals", "url": "https://www.udemy.com/course/software-engineering-fundamentals/" },
+      { "name": "YouTube: Software Engineering Full Course", "url": "https://www.youtube.com/watch?v=FIJdXj3zGj4" }
+    ]
+  },
+  {
+    "career": "Frontend Developer",
+    "description": "Frontend Developers build the user interface and experience of web applications using HTML, CSS, JavaScript, and frameworks like React, Angular, or Vue.",
+    "keywords": ["html", "css", "javascript", "react", "angular", "vue", "responsive design", "ui/ux", "git", "problem solving"],
+    "courses": [
+      { "name": "Coursera: Meta Front-End Developer Professional Certificate", "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer" },
+      { "name": "Udemy: The Complete Web Development Bootcamp", "url": "https://www.udemy.com/course/the-complete-web-development-bootcamp/" },
+      { "name": "YouTube: Frontend Development Full Course", "url": "https://www.youtube.com/watch?v=zJSY8tbf_ys" }
+    ]
+  },
+  {
+    "career": "Backend Developer",
+    "description": "Backend Developers focus on server-side logic, databases, and APIs to ensure smooth functionality and performance of applications.",
+    "keywords": ["python", "java", "node.js", "express", "sql", "nosql", "api", "server", "database", "scalability"],
+    "courses": [
+      { "name": "Coursera: Meta Back-End Developer Professional Certificate", "url": "https://www.coursera.org/professional-certificates/meta-back-end-developer" },
+      { "name": "Udemy: Node.js, Express, MongoDB Bootcamp", "url": "https://www.udemy.com/course/nodejs-express-mongodb-bootcamp/" },
+      { "name": "YouTube: Backend Development Full Course", "url": "https://www.youtube.com/watch?v=SccSCuHhOw0" }
+    ]
+  },
+  {
+    "career": "Full Stack Developer",
+    "description": "Full Stack Developers handle both frontend and backend, building complete web applications that manage databases, servers, and user interfaces.",
+    "keywords": ["frontend", "backend", "javascript", "react", "node.js", "python", "database", "css", "ui/ux"],
+    "courses": [
+      { "name": "Coursera: IBM Full Stack Software Developer Professional Certificate", "url": "https://www.coursera.org/professional-certificates/ibm-full-stack-software-developer" },
+      { "name": "Udemy: The Complete Web Development Bootcamp", "url": "https://www.udemy.com/course/the-complete-web-development-bootcamp/" },
+      { "name": "YouTube: MERN Stack Full Course", "url": "https://www.youtube.com/watch?v=R57qS-72tXw" }
+    ]
+  },
+  {
+    "career": "Mobile App Developer",
+    "description": "Mobile Developers build applications for smartphones and tablets using native or cross-platform technologies like Android, iOS, Flutter, or React Native.",
+    "keywords": ["android", "ios", "swift", "kotlin", "java", "flutter", "react native", "ui/ux"],
+    "courses": [
+      { "name": "Coursera: Meta iOS Developer Professional Certificate", "url": "https://www.coursera.org/professional-certificates/meta-ios-developer" },
+      { "name": "Udemy: The Complete iOS App Development Bootcamp", "url": "https://www.udemy.com/course/ios-13-app-development-bootcamp/" },
+      { "name": "YouTube: Android Development Full Course", "url": "https://www.youtube.com/watch?v=fis26HvvDII" }
+    ]
+  },
+  {
+    "career": "Embedded Systems Developer",
+    "description": "Embedded Developers create software for hardware devices such as IoT devices, microcontrollers, automotive systems, and robotics.",
+    "keywords": ["c", "c++", "embedded c", "microcontrollers", "firmware", "arduino", "raspberry pi", "iot"],
+    "courses": [
+      { "name": "Coursera: Embedded Software Essentials", "url": "https://www.coursera.org/learn/embedded-software-hardware" },
+      { "name": "Udemy: Mastering Microcontroller and Embedded Driver Development", "url": "https://www.udemy.com/course/mastering-microcontroller-with-peripheral-driver-development/" },
+      { "name": "YouTube: Embedded Systems Full Course", "url": "https://www.youtube.com/watch?v=1knh9mJzQao" }
+    ]
+  },
+  {
+    "career": "Game Developer",
+    "description": "Game Developers design and build video games using engines like Unity or Unreal. They work on gameplay mechanics, graphics, physics, and performance.",
+    "keywords": ["unity", "unreal engine", "c#", "c++", "gameplay", "graphics", "animation", "ai in games"],
+    "courses": [
+      { "name": "Coursera: Game Design and Development Specialization", "url": "https://www.coursera.org/specializations/game-design" },
+      { "name": "Udemy: Complete C# Unity Game Developer 2D", "url": "https://www.udemy.com/course/unitycourse/" },
+      { "name": "YouTube: Unity Game Development Full Course", "url": "https://www.youtube.com/watch?v=gB1F9G0JXOo" }
+    ]
+  },
+  {
+    "career": "Desktop Application Developer",
+    "description": "Desktop Developers build software applications for operating systems like Windows, macOS, and Linux using frameworks like Electron, JavaFX, or .NET.",
+    "keywords": ["c#", ".net", "javafx", "electron", "python", "tkinter", "qt"],
+    "courses": [
+      { "name": "Coursera: Object Oriented Programming in Java", "url": "https://www.coursera.org/learn/object-oriented-java" },
+      { "name": "Udemy: Windows Forms Development with C#", "url": "https://www.udemy.com/course/windows-forms-development-with-csharp/" },
+      { "name": "YouTube: Desktop App Development Full Course", "url": "https://www.youtube.com/watch?v=j9k9iVHYI7E" }
+    ]
+  },
+  {
+    "career": "API Developer",
+    "description": "API Developers design, build, and maintain APIs that allow different software applications to communicate with each other efficiently.",
+    "keywords": ["rest api", "graphql", "json", "http", "node.js", "python", "java", "integration"],
+    "courses": [
+      { "name": "Coursera: API Design and Fundamentals", "url": "https://www.coursera.org/learn/api-design" },
+      { "name": "Udemy: REST API Design, Development & Management", "url": "https://www.udemy.com/course/rest-api-design-the-complete-guide/" },
+      { "name": "YouTube: REST API Full Course", "url": "https://www.youtube.com/watch?v=Q-BpqyOT3a8" }
+    ]
+  }
+]
+
